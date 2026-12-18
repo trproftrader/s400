@@ -21,7 +21,7 @@ output/   results produced by the model
 | `tourism_arrivals_manual.csv` | Arriving visitors by nationality | Ministry of Culture and Tourism |
 | `congress_bills.csv` | 100 Türkiye bills | congress.gov |
 | `class_overrides.csv` | Hand coding of the bills, with reasons | Author |
-| `key_events.csv` | 33 events and their sources | `source_url` column |
+| `key_events.csv` | 37 events and their sources | `source_url` column |
 
 Columns of `model_params.csv`: `year`, `param` (K, B, P, p, kappa, W), `proxy` (indicator name), `value`, `unit`, `direction` (+ or −: whether the indicator raises or lowers the parameter), `source`, `status`.
 
