@@ -1,0 +1,467 @@
+year,param,proxy,value,unit,direction,source,status
+2000,B,tur_milex_gdp,3.637410781,% GSYH,+,WDI (SIPRI),observed
+2001,B,tur_milex_gdp,3.568861721,% GSYH,+,WDI (SIPRI),observed
+2002,B,tur_milex_gdp,3.7588155467,% GSYH,+,WDI (SIPRI),observed
+2003,B,tur_milex_gdp,3.2587721574,% GSYH,+,WDI (SIPRI),observed
+2004,B,tur_milex_gdp,2.6625908093,% GSYH,+,WDI (SIPRI),observed
+2005,B,tur_milex_gdp,2.3767050157,% GSYH,+,WDI (SIPRI),observed
+2006,B,tur_milex_gdp,2.3293234493,% GSYH,+,WDI (SIPRI),observed
+2007,B,tur_milex_gdp,2.1872626828,% GSYH,+,WDI (SIPRI),observed
+2008,B,tur_milex_gdp,2.1678108095,% GSYH,+,WDI (SIPRI),observed
+2009,B,tur_milex_gdp,2.4541439241,% GSYH,+,WDI (SIPRI),observed
+2010,B,tur_milex_gdp,2.2555202423,% GSYH,+,WDI (SIPRI),observed
+2011,B,tur_milex_gdp,2.0145200167,% GSYH,+,WDI (SIPRI),observed
+2012,B,tur_milex_gdp,1.9986172806,% GSYH,+,WDI (SIPRI),observed
+2013,B,tur_milex_gdp,1.9152239917,% GSYH,+,WDI (SIPRI),observed
+2014,B,tur_milex_gdp,1.8651949197,% GSYH,+,WDI (SIPRI),observed
+2015,B,tur_milex_gdp,1.810447304,% GSYH,+,WDI (SIPRI),observed
+2016,B,tur_milex_gdp,2.047651951,% GSYH,+,WDI (SIPRI),observed
+2017,B,tur_milex_gdp,2.0384707519,% GSYH,+,WDI (SIPRI),observed
+2018,B,tur_milex_gdp,2.4920666722,% GSYH,+,WDI (SIPRI),observed
+2019,B,tur_milex_gdp,2.6383842027,% GSYH,+,WDI (SIPRI),observed
+2020,B,tur_milex_gdp,2.1557795402,% GSYH,+,WDI (SIPRI),observed
+2021,B,tur_milex_gdp,1.8144583802,% GSYH,+,WDI (SIPRI),observed
+2022,B,tur_milex_gdp,1.624804171,% GSYH,+,WDI (SIPRI),observed
+2023,B,tur_milex_gdp,1.6852715823,% GSYH,+,WDI (SIPRI),observed
+2024,B,tur_milex_gdp,1.8403146028,% GSYH,+,WDI (SIPRI),observed
+2025,B,tur_milex_gdp,1.9082522771,% GSYH,+,WDI (SIPRI),observed
+2000,B,us_share_tur_arms_imports,0.4343776460626588,oran,+,SIPRI,observed
+2001,B,us_share_tur_arms_imports,0.2654690618762475,oran,+,SIPRI,observed
+2002,B,us_share_tur_arms_imports,0.5045558086560364,oran,+,SIPRI,observed
+2003,B,us_share_tur_arms_imports,0.6972477064220184,oran,+,SIPRI,observed
+2004,B,us_share_tur_arms_imports,0.496031746031746,oran,+,SIPRI,observed
+2005,B,us_share_tur_arms_imports,0.2360594795539033,oran,+,SIPRI,observed
+2006,B,us_share_tur_arms_imports,0.0,oran,+,SIPRI,observed
+2007,B,us_share_tur_arms_imports,0.0222222222222222,oran,+,SIPRI,observed
+2008,B,us_share_tur_arms_imports,0.0626003210272873,oran,+,SIPRI,observed
+2009,B,us_share_tur_arms_imports,0.0294117647058823,oran,+,SIPRI,observed
+2010,B,us_share_tur_arms_imports,0.0063965884861407,oran,+,SIPRI,observed
+2011,B,us_share_tur_arms_imports,0.4559193954659949,oran,+,SIPRI,observed
+2012,B,us_share_tur_arms_imports,0.6781376518218624,oran,+,SIPRI,observed
+2013,B,us_share_tur_arms_imports,0.4642392717815344,oran,+,SIPRI,observed
+2014,B,us_share_tur_arms_imports,0.7148463047743623,oran,+,SIPRI,observed
+2015,B,us_share_tur_arms_imports,0.6547085201793722,oran,+,SIPRI,observed
+2016,B,us_share_tur_arms_imports,0.5432098765432098,oran,+,SIPRI,observed
+2017,B,us_share_tur_arms_imports,0.3419203747072599,oran,+,SIPRI,observed
+2018,B,us_share_tur_arms_imports,0.226890756302521,oran,+,SIPRI,observed
+2019,B,us_share_tur_arms_imports,0.1495956873315364,oran,+,SIPRI,observed
+2020,B,us_share_tur_arms_imports,0.109090909090909,oran,+,SIPRI,observed
+2021,B,us_share_tur_arms_imports,0.0642570281124498,oran,+,SIPRI,observed
+2022,B,us_share_tur_arms_imports,0.1443850267379679,oran,+,SIPRI,observed
+2023,B,us_share_tur_arms_imports,0.1487481590574374,oran,+,SIPRI,observed
+2024,B,us_share_tur_arms_imports,0.2257217847769028,oran,+,SIPRI,observed
+2025,B,us_share_tur_arms_imports,0.1784776902887139,oran,+,SIPRI,observed
+2002,B,us_to_tur_tiv_3yr,1089.0,TIV,+,SIPRI,derived
+2003,B,us_to_tur_tiv_3yr,804.0,TIV,+,SIPRI,derived
+2004,B,us_to_tur_tiv_3yr,796.0,TIV,+,SIPRI,derived
+2005,B,us_to_tur_tiv_3yr,607.0,TIV,+,SIPRI,derived
+2006,B,us_to_tur_tiv_3yr,379.0,TIV,+,SIPRI,derived
+2007,B,us_to_tur_tiv_3yr,269.0,TIV,+,SIPRI,derived
+2008,B,us_to_tur_tiv_3yr,54.0,TIV,+,SIPRI,derived
+2009,B,us_to_tur_tiv_3yr,75.0,TIV,+,SIPRI,derived
+2010,B,us_to_tur_tiv_3yr,63.0,TIV,+,SIPRI,derived
+2011,B,us_to_tur_tiv_3yr,386.0,TIV,+,SIPRI,derived
+2012,B,us_to_tur_tiv_3yr,1370.0,TIV,+,SIPRI,derived
+2013,B,us_to_tur_tiv_3yr,1724.0,TIV,+,SIPRI,derived
+2014,B,us_to_tur_tiv_3yr,2455.0,TIV,+,SIPRI,derived
+2015,B,us_to_tur_tiv_3yr,1742.0,TIV,+,SIPRI,derived
+2016,B,us_to_tur_tiv_3yr,1561.0,TIV,+,SIPRI,derived
+2017,B,us_to_tur_tiv_3yr,614.0,TIV,+,SIPRI,derived
+2018,B,us_to_tur_tiv_3yr,430.0,TIV,+,SIPRI,derived
+2019,B,us_to_tur_tiv_3yr,365.0,TIV,+,SIPRI,derived
+2020,B,us_to_tur_tiv_3yr,231.0,TIV,+,SIPRI,derived
+2021,B,us_to_tur_tiv_3yr,139.0,TIV,+,SIPRI,derived
+2022,B,us_to_tur_tiv_3yr,55.0,TIV,+,SIPRI,derived
+2023,B,us_to_tur_tiv_3yr,144.0,TIV,+,SIPRI,derived
+2024,B,us_to_tur_tiv_3yr,214.0,TIV,+,SIPRI,derived
+2025,B,us_to_tur_tiv_3yr,255.0,TIV,+,SIPRI,derived
+2000,K,tur_current_account_gdp,-3.61057524589502,% GSYH,-,WDI,observed
+2001,K,tur_current_account_gdp,1.85959025093731,% GSYH,-,WDI,observed
+2002,K,tur_current_account_gdp,-0.259990521546323,% GSYH,-,WDI,observed
+2003,K,tur_current_account_gdp,-2.39510781690365,% GSYH,-,WDI,observed
+2004,K,tur_current_account_gdp,-3.46160310805252,% GSYH,-,WDI,observed
+2005,K,tur_current_account_gdp,-4.12736838327371,% GSYH,-,WDI,observed
+2006,K,tur_current_account_gdp,-5.5679426761279,% GSYH,-,WDI,observed
+2007,K,tur_current_account_gdp,-5.39177822047968,% GSYH,-,WDI,observed
+2008,K,tur_current_account_gdp,-5.0844969449165,% GSYH,-,WDI,observed
+2009,K,tur_current_account_gdp,-1.73697758122388,% GSYH,-,WDI,observed
+2010,K,tur_current_account_gdp,-5.70254261669491,% GSYH,-,WDI,observed
+2011,K,tur_current_account_gdp,-8.81351105932507,% GSYH,-,WDI,observed
+2012,K,tur_current_account_gdp,-4.72096418758118,% GSYH,-,WDI,observed
+2013,K,tur_current_account_gdp,-5.12686124176872,% GSYH,-,WDI,observed
+2014,K,tur_current_account_gdp,-3.40767483615583,% GSYH,-,WDI,observed
+2015,K,tur_current_account_gdp,-2.46712716353959,% GSYH,-,WDI,observed
+2016,K,tur_current_account_gdp,-2.54530792537505,% GSYH,-,WDI,observed
+2017,K,tur_current_account_gdp,-4.06783613710293,% GSYH,-,WDI,observed
+2018,K,tur_current_account_gdp,-1.85296766104815,% GSYH,-,WDI,observed
+2019,K,tur_current_account_gdp,1.93503114755598,% GSYH,-,WDI,observed
+2020,K,tur_current_account_gdp,-4.22884480277712,% GSYH,-,WDI,observed
+2021,K,tur_current_account_gdp,-0.841490012048298,% GSYH,-,WDI,observed
+2022,K,tur_current_account_gdp,-5.03921035996332,% GSYH,-,WDI,observed
+2023,K,tur_current_account_gdp,-3.66451360136676,% GSYH,-,WDI,observed
+2024,K,tur_current_account_gdp,-0.956581185006749,% GSYH,-,WDI,observed
+2025,K,tur_current_account_gdp,-1.89274225009628,% GSYH,-,WDI,observed
+2000,K,tur_energy_import_share,17.504751928342603,% mal ithalatı,+,TÜİK fasıl 27 (elle),observed_ots
+2001,K,tur_energy_import_share,20.143843003642388,% mal ithalatı,+,TÜİK fasıl 27 (elle),observed_ots
+2002,K,tur_energy_import_share,17.852978302339654,% mal ithalatı,+,TÜİK fasıl 27 (elle),observed_ots
+2003,K,tur_energy_import_share,16.69327967640511,% mal ithalatı,+,TÜİK fasıl 27 (elle),observed_ots
+2004,K,tur_energy_import_share,14.770681164773983,% mal ithalatı,+,TÜİK fasıl 27 (elle),observed_ots
+2005,K,tur_energy_import_share,18.202304310418956,% mal ithalatı,+,TÜİK fasıl 27 (elle),observed_ots
+2006,K,tur_energy_import_share,20.676235217193426,% mal ithalatı,+,TÜİK fasıl 27 (elle),observed_ots
+2007,K,tur_energy_import_share,19.923905557676346,% mal ithalatı,+,TÜİK fasıl 27 (elle),observed_ots
+2008,K,tur_energy_import_share,23.90589176637495,% mal ithalatı,+,TÜİK fasıl 27 (elle),observed_ots
+2009,K,tur_energy_import_share,21.22020875492911,% mal ithalatı,+,TÜİK fasıl 27 (elle),observed_ots
+2010,K,tur_energy_import_share,20.748264687334903,% mal ithalatı,+,TÜİK fasıl 27 (elle),observed_ots
+2011,K,tur_energy_import_share,22.47017198029785,% mal ithalatı,+,TÜİK fasıl 27 (elle),observed_ots
+2012,K,tur_energy_import_share,25.414771430932685,% mal ithalatı,+,TÜİK fasıl 27 (elle),observed_ots
+2013,K,tur_energy_import_share,22.142484762176696,% mal ithalatı,+,TÜİK fasıl 27 (elle),observed
+2014,K,tur_energy_import_share,22.368017546786394,% mal ithalatı,+,TÜİK fasıl 27 (elle),observed
+2015,K,tur_energy_import_share,18.09368484919352,% mal ithalatı,+,TÜİK fasıl 27 (elle),observed
+2016,K,tur_energy_import_share,13.583719460777763,% mal ithalatı,+,TÜİK fasıl 27 (elle),observed
+2017,K,tur_energy_import_share,15.774001893956683,% mal ithalatı,+,TÜİK fasıl 27 (elle),observed
+2018,K,tur_energy_import_share,18.86774890797107,% mal ithalatı,+,TÜİK fasıl 27 (elle),observed
+2019,K,tur_energy_import_share,19.83939079650914,% mal ithalatı,+,TÜİK fasıl 27 (elle),observed
+2020,K,tur_energy_import_share,13.176684296135116,% mal ithalatı,+,TÜİK fasıl 27 (elle),observed
+2021,K,tur_energy_import_share,18.676202605369145,% mal ithalatı,+,TÜİK fasıl 27 (elle),observed
+2022,K,tur_energy_import_share,26.545523034878183,% mal ithalatı,+,TÜİK fasıl 27 (elle),observed
+2023,K,tur_energy_import_share,19.093958068840944,% mal ithalatı,+,TÜİK fasıl 27 (elle),observed
+2024,K,tur_energy_import_share,19.066214434053784,% mal ithalatı,+,TÜİK fasıl 27 (elle),observed
+2025,K,tur_energy_import_share,17.111857705546342,% mal ithalatı,+,TÜİK fasıl 27 (elle),observed
+2000,K,tur_inflation,54.9153700139238,%,+,WDI,observed
+2001,K,tur_inflation,54.4002014152934,%,+,WDI,observed
+2002,K,tur_inflation,44.9641266765598,%,+,WDI,observed
+2003,K,tur_inflation,21.6024275567053,%,+,WDI,observed
+2004,K,tur_inflation,8.59826408463216,%,+,WDI,observed
+2005,K,tur_inflation,8.18323987782306,%,+,WDI,observed
+2006,K,tur_inflation,9.59734678405425,%,+,WDI,observed
+2007,K,tur_inflation,8.75618593554824,%,+,WDI,observed
+2008,K,tur_inflation,10.444127496627,%,+,WDI,observed
+2009,K,tur_inflation,6.25097928459433,%,+,WDI,observed
+2010,K,tur_inflation,8.56644062481412,%,+,WDI,observed
+2011,K,tur_inflation,6.4718820256722,%,+,WDI,observed
+2012,K,tur_inflation,8.89156955351783,%,+,WDI,observed
+2013,K,tur_inflation,7.49308913314732,%,+,WDI,observed
+2014,K,tur_inflation,8.8545718967802,%,+,WDI,observed
+2015,K,tur_inflation,7.67085521554052,%,+,WDI,observed
+2016,K,tur_inflation,7.7751335303658,%,+,WDI,observed
+2017,K,tur_inflation,11.1443085201022,%,+,WDI,observed
+2018,K,tur_inflation,16.3324781477783,%,+,WDI,observed
+2019,K,tur_inflation,15.176809642769,%,+,WDI,observed
+2020,K,tur_inflation,12.2789597724893,%,+,WDI,observed
+2021,K,tur_inflation,19.5964927532842,%,+,WDI,observed
+2022,K,tur_inflation,72.3088300496956,%,+,WDI,observed
+2023,K,tur_inflation,53.8594084019764,%,+,WDI,observed
+2024,K,tur_inflation,58.5064492168435,%,+,WDI,observed
+2025,K,tur_inflation,34.8811700293777,%,+,WDI,observed
+2000,K,tur_reserves_months_imports,4.1573873871006,ay,-,WDI,observed
+2001,K,tur_reserves_months_imports,4.59996500318701,ay,-,WDI,observed
+2002,K,tur_reserves_months_imports,5.64186686464109,ay,-,WDI,observed
+2003,K,tur_reserves_months_imports,5.24559296762758,ay,-,WDI,observed
+2004,K,tur_reserves_months_imports,4.07383655222625,ay,-,WDI,observed
+2005,K,tur_reserves_months_imports,4.74021599368579,ay,-,WDI,observed
+2006,K,tur_reserves_months_imports,4.83278965480535,ay,-,WDI,observed
+2007,K,tur_reserves_months_imports,4.81895725661339,ay,-,WDI,observed
+2008,K,tur_reserves_months_imports,3.91083997729573,ay,-,WDI,observed
+2009,K,tur_reserves_months_imports,5.49524053639619,ay,-,WDI,observed
+2010,K,tur_reserves_months_imports,4.98149669912826,ay,-,WDI,observed
+2011,K,tur_reserves_months_imports,4.01504832644044,ay,-,WDI,observed
+2012,K,tur_reserves_months_imports,5.52884305144565,ay,-,WDI,observed
+2013,K,tur_reserves_months_imports,5.46467548164703,ay,-,WDI,observed
+2014,K,tur_reserves_months_imports,5.46654268778751,ay,-,WDI,observed
+2015,K,tur_reserves_months_imports,5.46405803059575,ay,-,WDI,observed
+2016,K,tur_reserves_months_imports,5.43169973687983,ay,-,WDI,observed
+2017,K,tur_reserves_months_imports,4.78794864952257,ay,-,WDI,observed
+2018,K,tur_reserves_months_imports,4.21757739253257,ay,-,WDI,observed
+2019,K,tur_reserves_months_imports,5.18427528714443,ay,-,WDI,observed
+2020,K,tur_reserves_months_imports,4.6220883288877,ay,-,WDI,observed
+2021,K,tur_reserves_months_imports,4.44640226544604,ay,-,WDI,observed
+2022,K,tur_reserves_months_imports,3.87655812064327,ay,-,WDI,observed
+2023,K,tur_reserves_months_imports,4.15418696554689,ay,-,WDI,observed
+2024,K,tur_reserves_months_imports,4.69844515171534,ay,-,WDI,observed
+2025,K,tur_reserves_months_imports,5.127654800312,ay,-,WDI,observed
+2000,K,us_caatsa_active,0.0,yıl oranı,+,kronoloji,derived
+2001,K,us_caatsa_active,0.0,yıl oranı,+,kronoloji,derived
+2002,K,us_caatsa_active,0.0,yıl oranı,+,kronoloji,derived
+2003,K,us_caatsa_active,0.0,yıl oranı,+,kronoloji,derived
+2004,K,us_caatsa_active,0.0,yıl oranı,+,kronoloji,derived
+2005,K,us_caatsa_active,0.0,yıl oranı,+,kronoloji,derived
+2006,K,us_caatsa_active,0.0,yıl oranı,+,kronoloji,derived
+2007,K,us_caatsa_active,0.0,yıl oranı,+,kronoloji,derived
+2008,K,us_caatsa_active,0.0,yıl oranı,+,kronoloji,derived
+2009,K,us_caatsa_active,0.0,yıl oranı,+,kronoloji,derived
+2010,K,us_caatsa_active,0.0,yıl oranı,+,kronoloji,derived
+2011,K,us_caatsa_active,0.0,yıl oranı,+,kronoloji,derived
+2012,K,us_caatsa_active,0.0,yıl oranı,+,kronoloji,derived
+2013,K,us_caatsa_active,0.0,yıl oranı,+,kronoloji,derived
+2014,K,us_caatsa_active,0.0,yıl oranı,+,kronoloji,derived
+2015,K,us_caatsa_active,0.0,yıl oranı,+,kronoloji,derived
+2016,K,us_caatsa_active,0.0,yıl oranı,+,kronoloji,derived
+2017,K,us_caatsa_active,0.0,yıl oranı,+,kronoloji,derived
+2018,K,us_caatsa_active,0.0,yıl oranı,+,kronoloji,derived
+2019,K,us_caatsa_active,0.0,yıl oranı,+,kronoloji,derived
+2020,K,us_caatsa_active,0.0492,yıl oranı,+,kronoloji,derived
+2021,K,us_caatsa_active,1.0,yıl oranı,+,kronoloji,derived
+2022,K,us_caatsa_active,1.0,yıl oranı,+,kronoloji,derived
+2023,K,us_caatsa_active,1.0,yıl oranı,+,kronoloji,derived
+2024,K,us_caatsa_active,1.0,yıl oranı,+,kronoloji,derived
+2025,K,us_caatsa_active,1.0,yıl oranı,+,kronoloji,derived
+2000,K,us_f35_exclusion_active,0.0,yıl oranı,+,kronoloji,derived
+2001,K,us_f35_exclusion_active,0.0,yıl oranı,+,kronoloji,derived
+2002,K,us_f35_exclusion_active,0.0,yıl oranı,+,kronoloji,derived
+2003,K,us_f35_exclusion_active,0.0,yıl oranı,+,kronoloji,derived
+2004,K,us_f35_exclusion_active,0.0,yıl oranı,+,kronoloji,derived
+2005,K,us_f35_exclusion_active,0.0,yıl oranı,+,kronoloji,derived
+2006,K,us_f35_exclusion_active,0.0,yıl oranı,+,kronoloji,derived
+2007,K,us_f35_exclusion_active,0.0,yıl oranı,+,kronoloji,derived
+2008,K,us_f35_exclusion_active,0.0,yıl oranı,+,kronoloji,derived
+2009,K,us_f35_exclusion_active,0.0,yıl oranı,+,kronoloji,derived
+2010,K,us_f35_exclusion_active,0.0,yıl oranı,+,kronoloji,derived
+2011,K,us_f35_exclusion_active,0.0,yıl oranı,+,kronoloji,derived
+2012,K,us_f35_exclusion_active,0.0,yıl oranı,+,kronoloji,derived
+2013,K,us_f35_exclusion_active,0.0,yıl oranı,+,kronoloji,derived
+2014,K,us_f35_exclusion_active,0.0,yıl oranı,+,kronoloji,derived
+2015,K,us_f35_exclusion_active,0.0,yıl oranı,+,kronoloji,derived
+2016,K,us_f35_exclusion_active,0.0,yıl oranı,+,kronoloji,derived
+2017,K,us_f35_exclusion_active,0.0,yıl oranı,+,kronoloji,derived
+2018,K,us_f35_exclusion_active,0.0,yıl oranı,+,kronoloji,derived
+2019,K,us_f35_exclusion_active,0.4603,yıl oranı,+,kronoloji,derived
+2020,K,us_f35_exclusion_active,1.0,yıl oranı,+,kronoloji,derived
+2021,K,us_f35_exclusion_active,1.0,yıl oranı,+,kronoloji,derived
+2022,K,us_f35_exclusion_active,1.0,yıl oranı,+,kronoloji,derived
+2023,K,us_f35_exclusion_active,1.0,yıl oranı,+,kronoloji,derived
+2024,K,us_f35_exclusion_active,1.0,yıl oranı,+,kronoloji,derived
+2025,K,us_f35_exclusion_active,1.0,yıl oranı,+,kronoloji,derived
+2000,P,ru_sanctions_active,0.0,yıl oranı,+,kronoloji (emsal),derived
+2001,P,ru_sanctions_active,0.0,yıl oranı,+,kronoloji (emsal),derived
+2002,P,ru_sanctions_active,0.0,yıl oranı,+,kronoloji (emsal),derived
+2003,P,ru_sanctions_active,0.0,yıl oranı,+,kronoloji (emsal),derived
+2004,P,ru_sanctions_active,0.0,yıl oranı,+,kronoloji (emsal),derived
+2005,P,ru_sanctions_active,0.0,yıl oranı,+,kronoloji (emsal),derived
+2006,P,ru_sanctions_active,0.0,yıl oranı,+,kronoloji (emsal),derived
+2007,P,ru_sanctions_active,0.0,yıl oranı,+,kronoloji (emsal),derived
+2008,P,ru_sanctions_active,0.0,yıl oranı,+,kronoloji (emsal),derived
+2009,P,ru_sanctions_active,0.0,yıl oranı,+,kronoloji (emsal),derived
+2010,P,ru_sanctions_active,0.0,yıl oranı,+,kronoloji (emsal),derived
+2011,P,ru_sanctions_active,0.0,yıl oranı,+,kronoloji (emsal),derived
+2012,P,ru_sanctions_active,0.0,yıl oranı,+,kronoloji (emsal),derived
+2013,P,ru_sanctions_active,0.0,yıl oranı,+,kronoloji (emsal),derived
+2014,P,ru_sanctions_active,0.0,yıl oranı,+,kronoloji (emsal),derived
+2015,P,ru_sanctions_active,0.0932,yıl oranı,+,kronoloji (emsal),derived
+2016,P,ru_sanctions_active,0.4973,yıl oranı,+,kronoloji (emsal),derived
+2017,P,ru_sanctions_active,0.0,yıl oranı,+,kronoloji (emsal),derived
+2018,P,ru_sanctions_active,0.0,yıl oranı,+,kronoloji (emsal),derived
+2019,P,ru_sanctions_active,0.0,yıl oranı,+,kronoloji (emsal),derived
+2020,P,ru_sanctions_active,0.0,yıl oranı,+,kronoloji (emsal),derived
+2021,P,ru_sanctions_active,0.0,yıl oranı,+,kronoloji (emsal),derived
+2022,P,ru_sanctions_active,0.0,yıl oranı,+,kronoloji (emsal),derived
+2023,P,ru_sanctions_active,0.0,yıl oranı,+,kronoloji (emsal),derived
+2024,P,ru_sanctions_active,0.0,yıl oranı,+,kronoloji (emsal),derived
+2025,P,ru_sanctions_active,0.0,yıl oranı,+,kronoloji (emsal),derived
+2005,P,rus_gas_share_tur,0.6595160136991457,oran,+,EPDK (elle) / Comtrade,observed
+2006,P,rus_gas_share_tur,0.6391582012507858,oran,+,EPDK (elle) / Comtrade,observed
+2007,P,rus_gas_share_tur,0.6350650075330618,oran,+,EPDK (elle) / Comtrade,observed
+2008,P,rus_gas_share_tur,0.620053547523427,oran,+,EPDK (elle) / Comtrade,observed
+2009,P,rus_gas_share_tur,0.5430890227576974,oran,+,EPDK (elle) / Comtrade,observed
+2010,P,rus_gas_share_tur,0.4620885476916605,oran,+,EPDK (elle) / Comtrade,observed
+2011,P,rus_gas_share_tur,0.5790673291698956,oran,+,EPDK (elle) / Comtrade,observed
+2012,P,rus_gas_share_tur,0.5768694743260311,oran,+,EPDK (elle) / Comtrade,observed
+2013,P,rus_gas_share_tur,0.579027590624931,oran,+,EPDK (elle) / Comtrade,observed
+2014,P,rus_gas_share_tur,0.5475823149689416,oran,+,EPDK (elle) / Comtrade,observed
+2015,P,rus_gas_share_tur,0.5530592438102712,oran,+,EPDK (elle) / Comtrade,observed
+2016,P,rus_gas_share_tur,0.5294269934414912,oran,+,EPDK (elle) / Comtrade,observed
+2017,P,rus_gas_share_tur,0.5192760180995475,oran,+,EPDK (elle) / Comtrade,observed
+2018,P,rus_gas_share_tur,0.4701881388966231,oran,+,EPDK (elle) / Comtrade,observed
+2019,P,rus_gas_share_tur,0.3361128928800513,oran,+,EPDK (elle) / Comtrade,observed
+2020,P,rus_gas_share_tur,0.3361592486389893,oran,+,EPDK (elle) / Comtrade,observed
+2021,P,rus_gas_share_tur,0.44874284546197873,oran,+,EPDK (elle) / Comtrade,observed
+2022,P,rus_gas_share_tur,0.39469832790604076,oran,+,EPDK (elle) / Comtrade,observed
+2023,P,rus_gas_share_tur,0.4227081847714127,oran,+,EPDK (elle) / Comtrade,observed
+2024,P,rus_gas_share_tur,0.41315381226897513,oran,+,EPDK (elle) / Comtrade,observed
+2025,P,rus_gas_share_tur,0.36272005759637965,oran,+,EPDK (elle) / Comtrade,observed
+2000,P,rus_share_tur_imports,0.0713097632148233,oran,+,IMF IMTS,observed
+2001,P,rus_share_tur_imports,0.0829890977370153,oran,+,IMF IMTS,observed
+2002,P,rus_share_tur_imports,0.0754877121682423,oran,+,IMF IMTS,observed
+2003,P,rus_share_tur_imports,0.0786175316902811,oran,+,IMF IMTS,observed
+2004,P,rus_share_tur_imports,0.0927401361099503,oran,+,IMF IMTS,observed
+2005,P,rus_share_tur_imports,0.1104460029801742,oran,+,IMF IMTS,observed
+2006,P,rus_share_tur_imports,0.1277080005630823,oran,+,IMF IMTS,observed
+2007,P,rus_share_tur_imports,0.1383415412610698,oran,+,IMF IMTS,observed
+2008,P,rus_share_tur_imports,0.1552976833026607,oran,+,IMF IMTS,observed
+2009,P,rus_share_tur_imports,0.1380139321995175,oran,+,IMF IMTS,observed
+2010,P,rus_share_tur_imports,0.1164177917874792,oran,+,IMF IMTS,observed
+2011,P,rus_share_tur_imports,0.0994551844305585,oran,+,IMF IMTS,observed
+2012,P,rus_share_tur_imports,0.1125611986336122,oran,+,IMF IMTS,observed
+2013,P,rus_share_tur_imports,0.0998629733029909,oran,+,IMF IMTS,observed
+2014,P,rus_share_tur_imports,0.1011844165298616,oran,+,IMF IMTS,observed
+2015,P,rus_share_tur_imports,0.0971076036874606,oran,+,IMF IMTS,observed
+2016,P,rus_share_tur_imports,0.0764988116765694,oran,+,IMF IMTS,observed
+2017,P,rus_share_tur_imports,0.0841883258081933,oran,+,IMF IMTS,observed
+2018,P,rus_share_tur_imports,0.0982500856756048,oran,+,IMF IMTS,observed
+2019,P,rus_share_tur_imports,0.1098919107522103,oran,+,IMF IMTS,observed
+2020,P,rus_share_tur_imports,0.0812206994526745,oran,+,IMF IMTS,observed
+2021,P,rus_share_tur_imports,0.1066935697671243,oran,+,IMF IMTS,observed
+2022,P,rus_share_tur_imports,0.1618015874554842,oran,+,IMF IMTS,observed
+2023,P,rus_share_tur_imports,0.1260431795311136,oran,+,IMF IMTS,observed
+2024,P,rus_share_tur_imports,0.1279565177856228,oran,+,IMF IMTS,observed
+2025,P,rus_share_tur_imports,0.1161371510119791,oran,+,IMF IMTS,observed
+2010,P,rus_tourist_share_tur,0.10851567696290512,oran,+,Kültür ve Turizm Bak. (elle),observed
+2011,P,rus_tourist_share_tur,0.11025577379708772,oran,+,Kültür ve Turizm Bak. (elle),observed
+2012,P,rus_tourist_share_tur,0.1132663382545646,oran,+,Kültür ve Turizm Bak. (elle),observed
+2013,P,rus_tourist_share_tur,0.12229430006183312,oran,+,Kültür ve Turizm Bak. (elle),observed
+2014,P,rus_tourist_share_tur,0.12158806555205373,oran,+,Kültür ve Turizm Bak. (elle),observed
+2015,P,rus_tourist_share_tur,0.10067706026095119,oran,+,Kültür ve Turizm Bak. (elle),observed
+2016,P,rus_tourist_share_tur,0.03416885145292839,oran,+,Kültür ve Turizm Bak. (elle),observed
+2017,P,rus_tourist_share_tur,0.14549315190474654,oran,+,Kültür ve Turizm Bak. (elle),observed
+2018,P,rus_tourist_share_tur,0.15104721510501273,oran,+,Kültür ve Turizm Bak. (elle),observed
+2019,P,rus_tourist_share_tur,0.15574620392795235,oran,+,Kültür ve Turizm Bak. (elle),observed
+2020,P,rus_tourist_share_tur,0.1671683990208111,oran,+,Kültür ve Turizm Bak. (elle),observed
+2021,P,rus_tourist_share_tur,0.189963235261388,oran,+,Kültür ve Turizm Bak. (elle),observed
+2022,P,rus_tourist_share_tur,0.1174168526241633,oran,+,Kültür ve Turizm Bak. (elle),observed
+2023,P,rus_tourist_share_tur,0.12830278821959643,oran,+,Kültür ve Turizm Bak. (elle),observed
+2024,P,rus_tourist_share_tur,0.1274993239030066,oran,+,Kültür ve Turizm Bak. (elle),observed
+2025,P,rus_tourist_share_tur,0.13081902046336097,oran,+,Kültür ve Turizm Bak. (elle),observed
+2000,W,un_dist_tur_rus,0.4850760996341705,ideal nokta farkı,?,Bailey-Strezhnev-Voeten,observed
+2001,W,un_dist_tur_rus,0.4985721707344055,ideal nokta farkı,?,Bailey-Strezhnev-Voeten,observed
+2002,W,un_dist_tur_rus,0.5195788145065308,ideal nokta farkı,?,Bailey-Strezhnev-Voeten,observed
+2003,W,un_dist_tur_rus,0.3102293908596039,ideal nokta farkı,?,Bailey-Strezhnev-Voeten,observed
+2004,W,un_dist_tur_rus,0.5767804384231567,ideal nokta farkı,?,Bailey-Strezhnev-Voeten,observed
+2005,W,un_dist_tur_rus,0.6068371534347534,ideal nokta farkı,?,Bailey-Strezhnev-Voeten,observed
+2006,W,un_dist_tur_rus,0.632472038269043,ideal nokta farkı,?,Bailey-Strezhnev-Voeten,observed
+2007,W,un_dist_tur_rus,0.5528282523155212,ideal nokta farkı,?,Bailey-Strezhnev-Voeten,observed
+2008,W,un_dist_tur_rus,0.5773431062698364,ideal nokta farkı,?,Bailey-Strezhnev-Voeten,observed
+2009,W,un_dist_tur_rus,0.5201746225357056,ideal nokta farkı,?,Bailey-Strezhnev-Voeten,observed
+2010,W,un_dist_tur_rus,0.4484936594963074,ideal nokta farkı,?,Bailey-Strezhnev-Voeten,observed
+2011,W,un_dist_tur_rus,0.6422895789146423,ideal nokta farkı,?,Bailey-Strezhnev-Voeten,observed
+2012,W,un_dist_tur_rus,0.6167548894882202,ideal nokta farkı,?,Bailey-Strezhnev-Voeten,observed
+2013,W,un_dist_tur_rus,0.7354136109352112,ideal nokta farkı,?,Bailey-Strezhnev-Voeten,observed
+2014,W,un_dist_tur_rus,0.6741675138473511,ideal nokta farkı,?,Bailey-Strezhnev-Voeten,observed
+2015,W,un_dist_tur_rus,0.6895747184753418,ideal nokta farkı,?,Bailey-Strezhnev-Voeten,observed
+2016,W,un_dist_tur_rus,1.0222591161727903,ideal nokta farkı,?,Bailey-Strezhnev-Voeten,observed
+2017,W,un_dist_tur_rus,0.5585247874259949,ideal nokta farkı,?,Bailey-Strezhnev-Voeten,observed
+2018,W,un_dist_tur_rus,0.8899247050285339,ideal nokta farkı,?,Bailey-Strezhnev-Voeten,observed
+2019,W,un_dist_tur_rus,0.8984462022781372,ideal nokta farkı,?,Bailey-Strezhnev-Voeten,observed
+2020,W,un_dist_tur_rus,1.015014886856079,ideal nokta farkı,?,Bailey-Strezhnev-Voeten,observed
+2021,W,un_dist_tur_rus,1.4728212356567385,ideal nokta farkı,?,Bailey-Strezhnev-Voeten,observed
+2022,W,un_dist_tur_rus,2.036747694015503,ideal nokta farkı,?,Bailey-Strezhnev-Voeten,observed
+2023,W,un_dist_tur_rus,1.725325107574463,ideal nokta farkı,?,Bailey-Strezhnev-Voeten,observed
+2000,W,un_dist_tur_usa,1.987452268600464,ideal nokta farkı,?,Bailey-Strezhnev-Voeten,observed
+2001,W,un_dist_tur_usa,2.0463967323303223,ideal nokta farkı,?,Bailey-Strezhnev-Voeten,observed
+2002,W,un_dist_tur_usa,1.9602210521698,ideal nokta farkı,?,Bailey-Strezhnev-Voeten,observed
+2003,W,un_dist_tur_usa,2.2077345848083496,ideal nokta farkı,?,Bailey-Strezhnev-Voeten,observed
+2004,W,un_dist_tur_usa,2.090804100036621,ideal nokta farkı,?,Bailey-Strezhnev-Voeten,observed
+2005,W,un_dist_tur_usa,2.08591890335083,ideal nokta farkı,?,Bailey-Strezhnev-Voeten,observed
+2006,W,un_dist_tur_usa,2.108928680419922,ideal nokta farkı,?,Bailey-Strezhnev-Voeten,observed
+2007,W,un_dist_tur_usa,2.18542742729187,ideal nokta farkı,?,Bailey-Strezhnev-Voeten,observed
+2008,W,un_dist_tur_usa,2.143798351287842,ideal nokta farkı,?,Bailey-Strezhnev-Voeten,observed
+2009,W,un_dist_tur_usa,1.9425315856933592,ideal nokta farkı,?,Bailey-Strezhnev-Voeten,observed
+2010,W,un_dist_tur_usa,2.0860049724578857,ideal nokta farkı,?,Bailey-Strezhnev-Voeten,observed
+2011,W,un_dist_tur_usa,1.969432353973389,ideal nokta farkı,?,Bailey-Strezhnev-Voeten,observed
+2012,W,un_dist_tur_usa,2.100269079208374,ideal nokta farkı,?,Bailey-Strezhnev-Voeten,observed
+2013,W,un_dist_tur_usa,2.1572959423065186,ideal nokta farkı,?,Bailey-Strezhnev-Voeten,observed
+2014,W,un_dist_tur_usa,2.175575256347656,ideal nokta farkı,?,Bailey-Strezhnev-Voeten,observed
+2015,W,un_dist_tur_usa,2.0423099994659424,ideal nokta farkı,?,Bailey-Strezhnev-Voeten,observed
+2016,W,un_dist_tur_usa,2.101283073425293,ideal nokta farkı,?,Bailey-Strezhnev-Voeten,observed
+2017,W,un_dist_tur_usa,2.0794153213500977,ideal nokta farkı,?,Bailey-Strezhnev-Voeten,observed
+2018,W,un_dist_tur_usa,2.192641496658325,ideal nokta farkı,?,Bailey-Strezhnev-Voeten,observed
+2019,W,un_dist_tur_usa,1.930407166481018,ideal nokta farkı,?,Bailey-Strezhnev-Voeten,observed
+2020,W,un_dist_tur_usa,1.98258113861084,ideal nokta farkı,?,Bailey-Strezhnev-Voeten,observed
+2021,W,un_dist_tur_usa,1.7573271989822388,ideal nokta farkı,?,Bailey-Strezhnev-Voeten,observed
+2022,W,un_dist_tur_usa,1.4919312000274658,ideal nokta farkı,?,Bailey-Strezhnev-Voeten,observed
+2023,W,un_dist_tur_usa,1.5339248180389404,ideal nokta farkı,?,Bailey-Strezhnev-Voeten,observed
+2000,kappa,rus_to_tur_flow_over_rus_gdp,0.014965080905668797,oran,+,IMF IMTS / WDI,derived
+2001,kappa,rus_to_tur_flow_over_rus_gdp,0.011205640630694047,oran,+,IMF IMTS / WDI,derived
+2002,kappa,rus_to_tur_flow_over_rus_gdp,0.011264989236078663,oran,+,IMF IMTS / WDI,derived
+2003,kappa,rus_to_tur_flow_over_rus_gdp,0.012667243214001414,oran,+,IMF IMTS / WDI,derived
+2004,kappa,rus_to_tur_flow_over_rus_gdp,0.015274332560410955,oran,+,IMF IMTS / WDI,derived
+2005,kappa,rus_to_tur_flow_over_rus_gdp,0.016845125911910275,oran,+,IMF IMTS / WDI,derived
+2006,kappa,rus_to_tur_flow_over_rus_gdp,0.017987230685102967,oran,+,IMF IMTS / WDI,derived
+2007,kappa,rus_to_tur_flow_over_rus_gdp,0.018085678487573482,oran,+,IMF IMTS / WDI,derived
+2008,kappa,rus_to_tur_flow_over_rus_gdp,0.01888461542595601,oran,+,IMF IMTS / WDI,derived
+2009,kappa,rus_to_tur_flow_over_rus_gdp,0.015908191872326987,oran,+,IMF IMTS / WDI,derived
+2010,kappa,rus_to_tur_flow_over_rus_gdp,0.014165128641683044,oran,+,IMF IMTS / WDI,derived
+2011,kappa,rus_to_tur_flow_over_rus_gdp,0.01170763377122474,oran,+,IMF IMTS / WDI,derived
+2012,kappa,rus_to_tur_flow_over_rus_gdp,0.012056950494302754,oran,+,IMF IMTS / WDI,derived
+2013,kappa,rus_to_tur_flow_over_rus_gdp,0.011361779967828362,oran,+,IMF IMTS / WDI,derived
+2014,kappa,rus_to_tur_flow_over_rus_gdp,0.012340319994360452,oran,+,IMF IMTS / WDI,derived
+2015,kappa,rus_to_tur_flow_over_rus_gdp,0.015214023327069804,oran,+,IMF IMTS / WDI,derived
+2016,kappa,rus_to_tur_flow_over_rus_gdp,0.012114193361579798,oran,+,IMF IMTS / WDI,derived
+2017,kappa,rus_to_tur_flow_over_rus_gdp,0.012766506881862651,oran,+,IMF IMTS / WDI,derived
+2018,kappa,rus_to_tur_flow_over_rus_gdp,0.013703226292613556,oran,+,IMF IMTS / WDI,derived
+2019,kappa,rus_to_tur_flow_over_rus_gdp,0.013652490344143597,oran,+,IMF IMTS / WDI,derived
+2020,kappa,rus_to_tur_flow_over_rus_gdp,0.011941327738478355,oran,+,IMF IMTS / WDI,derived
+2021,kappa,rus_to_tur_flow_over_rus_gdp,0.01583182343775541,oran,+,IMF IMTS / WDI,derived
+2022,kappa,rus_to_tur_flow_over_rus_gdp,0.025670261380500776,oran,+,IMF IMTS / WDI,derived
+2023,kappa,rus_to_tur_flow_over_rus_gdp,0.022283405362178443,oran,+,IMF IMTS / WDI,derived
+2024,kappa,rus_to_tur_flow_over_rus_gdp,0.020132227889258666,oran,+,IMF IMTS / WDI,derived
+2025,kappa,rus_to_tur_flow_over_rus_gdp,0.016568569982921992,oran,+,IMF IMTS / WDI,derived
+2000,kappa,tur_to_rus_flow_over_rus_gdp,0.0013409258955159097,oran,+,IMF IMTS / WDI,derived
+2001,kappa,tur_to_rus_flow_over_rus_gdp,0.0016616074247932265,oran,+,IMF IMTS / WDI,derived
+2002,kappa,tur_to_rus_flow_over_rus_gdp,0.002096489166811319,oran,+,IMF IMTS / WDI,derived
+2003,kappa,tur_to_rus_flow_over_rus_gdp,0.0021290857572850417,oran,+,IMF IMTS / WDI,derived
+2004,kappa,tur_to_rus_flow_over_rus_gdp,0.0020735009048245307,oran,+,IMF IMTS / WDI,derived
+2005,kappa,tur_to_rus_flow_over_rus_gdp,0.002274828828618688,oran,+,IMF IMTS / WDI,derived
+2006,kappa,tur_to_rus_flow_over_rus_gdp,0.00270786256206196,oran,+,IMF IMTS / WDI,derived
+2007,kappa,tur_to_rus_flow_over_rus_gdp,0.003217513238392892,oran,+,IMF IMTS / WDI,derived
+2008,kappa,tur_to_rus_flow_over_rus_gdp,0.0036933250120827826,oran,+,IMF IMTS / WDI,derived
+2009,kappa,tur_to_rus_flow_over_rus_gdp,0.0026346138860427635,oran,+,IMF IMTS / WDI,derived
+2010,kappa,tur_to_rus_flow_over_rus_gdp,0.0031994976278317423,oran,+,IMF IMTS / WDI,derived
+2011,kappa,tur_to_rus_flow_over_rus_gdp,0.002639475894205172,oran,+,IMF IMTS / WDI,derived
+2012,kappa,tur_to_rus_flow_over_rus_gdp,0.0031073550868943,oran,+,IMF IMTS / WDI,derived
+2013,kappa,tur_to_rus_flow_over_rus_gdp,0.00317246168780818,oran,+,IMF IMTS / WDI,derived
+2014,kappa,tur_to_rus_flow_over_rus_gdp,0.003231614343676541,oran,+,IMF IMTS / WDI,derived
+2015,kappa,tur_to_rus_flow_over_rus_gdp,0.0029580533634103357,oran,+,IMF IMTS / WDI,derived
+2016,kappa,tur_to_rus_flow_over_rus_gdp,0.001688769319559187,oran,+,IMF IMTS / WDI,derived
+2017,kappa,tur_to_rus_flow_over_rus_gdp,0.0021414563177115068,oran,+,IMF IMTS / WDI,derived
+2018,kappa,tur_to_rus_flow_over_rus_gdp,0.0025365028371651193,oran,+,IMF IMTS / WDI,derived
+2019,kappa,tur_to_rus_flow_over_rus_gdp,0.0029236559519476256,oran,+,IMF IMTS / WDI,derived
+2020,kappa,tur_to_rus_flow_over_rus_gdp,0.003422656820257068,oran,+,IMF IMTS / WDI,derived
+2021,kappa,tur_to_rus_flow_over_rus_gdp,0.0035595327755891673,oran,+,IMF IMTS / WDI,derived
+2022,kappa,tur_to_rus_flow_over_rus_gdp,0.004319906003269465,oran,+,IMF IMTS / WDI,mirror
+2023,kappa,tur_to_rus_flow_over_rus_gdp,0.005650750485962571,oran,+,IMF IMTS / WDI,mirror
+2024,kappa,tur_to_rus_flow_over_rus_gdp,0.0041507172678487275,oran,+,IMF IMTS / WDI,mirror
+2025,kappa,tur_to_rus_flow_over_rus_gdp,0.0027829215596730746,oran,+,IMF IMTS / WDI,mirror
+2009,p,us_congress_restrictive_weight,19.678775126479266,"ağırlıklı tasarı, 2 yıllık ort.",-,congress.gov,derived
+2010,p,us_congress_restrictive_weight,14.094516733501209,"ağırlıklı tasarı, 2 yıllık ort.",-,congress.gov,derived
+2011,p,us_congress_restrictive_weight,18.794808721060562,"ağırlıklı tasarı, 2 yıllık ort.",-,congress.gov,derived
+2012,p,us_congress_restrictive_weight,20.864841802808698,"ağırlıklı tasarı, 2 yıllık ort.",-,congress.gov,derived
+2013,p,us_congress_restrictive_weight,13.117443327940611,"ağırlıklı tasarı, 2 yıllık ort.",-,congress.gov,derived
+2014,p,us_congress_restrictive_weight,14.000556411552058,"ağırlıklı tasarı, 2 yıllık ort.",-,congress.gov,derived
+2015,p,us_congress_restrictive_weight,14.133390281554211,"ağırlıklı tasarı, 2 yıllık ort.",-,congress.gov,derived
+2016,p,us_congress_restrictive_weight,6.925114945933055,"ağırlıklı tasarı, 2 yıllık ort.",-,congress.gov,derived
+2017,p,us_congress_restrictive_weight,4.830927370272656,"ağırlıklı tasarı, 2 yıllık ort.",-,congress.gov,derived
+2018,p,us_congress_restrictive_weight,13.326952122948024,"ağırlıklı tasarı, 2 yıllık ort.",-,congress.gov,derived
+2019,p,us_congress_restrictive_weight,31.105073076815273,"ağırlıklı tasarı, 2 yıllık ort.",-,congress.gov,derived
+2020,p,us_congress_restrictive_weight,30.69081741768079,"ağırlıklı tasarı, 2 yıllık ort.",-,congress.gov,derived
+2021,p,us_congress_restrictive_weight,14.925925178976431,"ağırlıklı tasarı, 2 yıllık ort.",-,congress.gov,derived
+2022,p,us_congress_restrictive_weight,9.51605879636239,"ağırlıklı tasarı, 2 yıllık ort.",-,congress.gov,derived
+2023,p,us_congress_restrictive_weight,8.37915060751579,"ağırlıklı tasarı, 2 yıllık ort.",-,congress.gov,derived
+2024,p,us_congress_restrictive_weight,11.444193244765085,"ağırlıklı tasarı, 2 yıllık ort.",-,congress.gov,derived
+2025,p,us_congress_restrictive_weight,12.173679375842951,"ağırlıklı tasarı, 2 yıllık ort.",-,congress.gov,derived
+2009,p,us_congress_supportive_weight,4.465735902799727,"ağırlıklı tasarı, 2 yıllık ort.",+,congress.gov,derived
+2010,p,us_congress_supportive_weight,3.2821740957339185,"ağırlıklı tasarı, 2 yıllık ort.",+,congress.gov,derived
+2011,p,us_congress_supportive_weight,3.791759469228055,"ağırlıklı tasarı, 2 yıllık ort.",+,congress.gov,derived
+2012,p,us_congress_supportive_weight,7.338931750339106,"ağırlıklı tasarı, 2 yıllık ort.",+,congress.gov,derived
+2013,p,us_congress_supportive_weight,4.596478425445106,"ağırlıklı tasarı, 2 yıllık ort.",+,congress.gov,derived
+2014,p,us_congress_supportive_weight,0.0,"ağırlıklı tasarı, 2 yıllık ort.",+,congress.gov,derived
+2015,p,us_congress_supportive_weight,3.5222612188617117,"ağırlıklı tasarı, 2 yıllık ort.",+,congress.gov,derived
+2016,p,us_congress_supportive_weight,4.715408399421657,"ağırlıklı tasarı, 2 yıllık ort.",+,congress.gov,derived
+2017,p,us_congress_supportive_weight,3.886294361119891,"ağırlıklı tasarı, 2 yıllık ort.",+,congress.gov,derived
+2018,p,us_congress_supportive_weight,3.1931471805599454,"ağırlıklı tasarı, 2 yıllık ort.",+,congress.gov,derived
+2019,p,us_congress_supportive_weight,1.549306144334055,"ağırlıklı tasarı, 2 yıllık ort.",+,congress.gov,derived
+2020,p,us_congress_supportive_weight,2.7917594692280554,"ağırlıklı tasarı, 2 yıllık ort.",+,congress.gov,derived
+2021,p,us_congress_supportive_weight,3.2154083994216567,"ağırlıklı tasarı, 2 yıllık ort.",+,congress.gov,derived
+2022,p,us_congress_supportive_weight,1.4729550745276567,"ağırlıklı tasarı, 2 yıllık ort.",+,congress.gov,derived
+2023,p,us_congress_supportive_weight,5.878953104175873,"ağırlıklı tasarı, 2 yıllık ort.",+,congress.gov,derived
+2024,p,us_congress_supportive_weight,5.878953104175873,"ağırlıklı tasarı, 2 yıllık ort.",+,congress.gov,derived
+2025,p,us_congress_supportive_weight,0.0,"ağırlıklı tasarı, 2 yıllık ort.",+,congress.gov,derived
+2015,p,us_executive_positive_signals,0.0,olay sayısı,+,kronoloji,derived
+2016,p,us_executive_positive_signals,0.0,olay sayısı,+,kronoloji,derived
+2017,p,us_executive_positive_signals,0.0,olay sayısı,+,kronoloji,derived
+2018,p,us_executive_positive_signals,0.0,olay sayısı,+,kronoloji,derived
+2019,p,us_executive_positive_signals,0.0,olay sayısı,+,kronoloji,derived
+2020,p,us_executive_positive_signals,0.0,olay sayısı,+,kronoloji,derived
+2021,p,us_executive_positive_signals,0.0,olay sayısı,+,kronoloji,derived
+2022,p,us_executive_positive_signals,0.0,olay sayısı,+,kronoloji,derived
+2023,p,us_executive_positive_signals,0.0,olay sayısı,+,kronoloji,derived
+2024,p,us_executive_positive_signals,0.0,olay sayısı,+,kronoloji,derived
+2025,p,us_executive_positive_signals,1.0,olay sayısı,+,kronoloji,derived
