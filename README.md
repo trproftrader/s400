@@ -1,15 +1,92 @@
-# Credible Threats and the Price of Consent: Türkiye's S-400/F-35 Dilemma — data files
+# Credible Threats and the Price of Consent: Türkiye's S-400/F-35 Dilemma — code and data
 
-This repository holds the input files from which every number in the paper was produced, and the output files that contain all of its results. Checking a result does not require running code: comparing the relevant row of an output file with the figure or table in the paper is enough. The steps of the calculation are in Section 5 of the paper.
+This repository holds the Python code, the input files from which every number in the paper was produced, and the output files that contain all of its results. Checking a result does not require running code: comparing the relevant row of an output file with the figure or table in the paper is enough. The steps of the calculation are in Section 5 of the paper. To reproduce the results, see [Running the code](#running-the-code).
 
 Random draws (5,000 Monte Carlo draws) use fixed seeds; the calculations gave identical results on two different computers.
 
-## Folders
+## Repository layout
 
 ```
-input/    data read by the model
-output/   results produced by the model
+input/                  data read by the model
+output/                 results produced by the model
+sources/                one module per data source (downloading and reading)
+config.py, common.py    settings and shared helpers
+collect_model_data.py   step 1: indicators -> model_params.csv
+build_vector.py         step 1 (called by collect_model_data.py): dyadic indicators
+build_dyad_db.py        step 1 (called by collect_model_data.py): dyadic panel database
+calibrate_params.py     step 2: parameter indices, calibration, Monte Carlo
+validate_model.py       step 3: decomposition of the margin, required P, validation
+outside_option.py       step 4a: outside option (F-16 substitute)
+scenarios_2027.py       step 4b: 2027 scenarios
+requirements.txt        Python packages
 ```
+
+## Running the code
+
+Python 3.10 or later. Install the packages:
+
+```
+pip install -r requirements.txt
+```
+
+The scripts read from and write to a `data/` folder (created on first run, not stored in the repository). Run every command from the repository root.
+
+### Route A: reproduce the results from `model_params.csv` (recommended)
+
+This route needs no internet connection and no API keys. It starts from the 19 indicators in `input/model_params.csv` and reproduces every file in `output/`.
+
+```
+mkdir -p data/raw/chronology data/processed/model
+cp input/key_events.csv data/raw/chronology/
+cp input/model_params.csv data/processed/model/
+
+python calibrate_params.py    # proxy_scores, param_index, calibration
+python validate_model.py      # decomposition, required_shift, validation
+python outside_option.py      # outside_option, outside_option_required
+python scenarios_2027.py      # scenarios_2027
+```
+
+The results are written to `data/processed/model/`, each step with a short text report (`*_report.txt`). Each CSV file there should match the file of the same name in `output/`.
+
+### Route B: rebuild the indicators from the original sources
+
+This route rebuilds `model_params.csv` itself and then runs Route A. It needs an internet connection, and some sources have to be downloaded by hand.
+
+1. Put the hand-coded and hand-collected files where the scripts look for them:
+
+   ```
+   mkdir -p data/raw/manual data/raw/chronology data/raw/congress
+   cp input/energy_imports_manual.csv input/gas_imports_manual.csv input/tourism_arrivals_manual.csv data/raw/manual/
+   cp input/key_events.csv data/raw/chronology/
+   cp input/class_overrides.csv data/raw/congress/
+   ```
+
+2. Download the sources that have no open API and place them in the folder named in the first lines of each module:
+   - SIPRI arms transfers (CSV export from armstransfers.sipri.org) → `data/raw/sipri/` (`sources/sipri.py`)
+   - ATOP 5.1 dyad-year file (atopdata.org) → `data/raw/atop/` (`sources/atop.py`)
+
+   World Bank WDI, IMF trade and the UN voting data (Harvard Dataverse) are downloaded automatically.
+
+3. API keys (free), given as environment variables:
+   - `CONGRESS_API_KEY` (required for the bills): https://api.congress.gov/sign-up/
+   - `COMTRADE_KEY` (optional; without it the slower public preview API is used): comtradeplus.un.org
+   - `DATAVERSE_API_TOKEN` (optional)
+
+   ```
+   export CONGRESS_API_KEY=...
+   ```
+
+   Do not write keys into `config.py`; the code reads them from the environment.
+
+4. Run step 1, then the four commands of Route A (without the `cp` lines):
+
+   ```
+   python collect_model_data.py
+   ```
+
+   Downloads are cached for 30 days (`config.MODEL_CACHE_DAYS`); `--offline` uses only the cache, `--refresh` downloads again. The script writes `collection_report.txt`, which lists indicators that could not be computed and why.
+
+Sources revise their published data from time to time, so Route B can give slightly different indicator values from those in `input/model_params.csv`. The paper's results are those of Route A.
 
 ## Input files (`input/`)
 
