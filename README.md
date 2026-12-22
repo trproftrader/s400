@@ -18,6 +18,7 @@ calibrate_params.py     step 2: parameter indices, calibration, Monte Carlo
 validate_model.py       step 3: decomposition of the margin, required P, validation
 outside_option.py       step 4a: outside option (F-16 substitute)
 scenarios_2027.py       step 4b: 2027 scenarios
+robustness.py           step 5: other parameter ranges, comparable scenario steps
 requirements.txt        Python packages
 ```
 
@@ -33,7 +34,7 @@ The scripts read from and write to a `data/` folder (created on first run, not s
 
 ### Route A: reproduce the results from `model_params.csv` (recommended)
 
-This route needs no internet connection and no API keys. It starts from the 19 indicators in `input/model_params.csv` and reproduces every file in `output/`.
+This route needs no internet connection and no API keys. It starts from the 20 indicators in `input/model_params.csv` and reproduces every file in `output/`.
 
 ```
 mkdir -p data/raw/chronology data/processed/model
@@ -44,6 +45,7 @@ python calibrate_params.py    # proxy_scores, param_index, calibration
 python validate_model.py      # decomposition, required_shift, validation
 python outside_option.py      # outside_option, outside_option_required
 python scenarios_2027.py      # scenarios_2027
+python robustness.py          # range_sensitivity, range_required_p, axis_sensitivity
 ```
 
 The results are written to `data/processed/model/`, each step with a short text report (`*_report.txt`). Each CSV file there should match the file of the same name in `output/`.
@@ -78,7 +80,7 @@ This route rebuilds `model_params.csv` itself and then runs Route A. It needs an
 
    Do not write keys into `config.py`; the code reads them from the environment.
 
-4. Run step 1, then the four commands of Route A (without the `cp` lines):
+4. Run step 1, then the five commands of Route A (without the `cp` lines):
 
    ```
    python collect_model_data.py
@@ -92,7 +94,7 @@ Sources revise their published data from time to time, so Route B can give sligh
 
 | File | Content | Source |
 |---|---|---|
-| `model_params.csv` | 19 indicators, 2000–2025 | The tables below and the databases in Section 4 of the paper |
+| `model_params.csv` | 20 indicators, 2000–2025 | The tables below and the databases in Section 4 of the paper |
 | `energy_imports_manual.csv` | Chapter 27 and total imports; Special Trade System 2000–2014, General Trade System 2013–2025 | TurkStat |
 | `gas_imports_manual.csv` | Natural gas imports by country | EMRA (Energy Market Regulatory Authority) |
 | `tourism_arrivals_manual.csv` | Arriving visitors by nationality | Ministry of Culture and Tourism |
@@ -115,6 +117,9 @@ Columns of `model_params.csv`: `year`, `param` (K, B, P, p, kappa, W), `proxy` (
 | `outside_option.csv` | Credibility by substitute level | Section 7, Figure 8 |
 | `outside_option_required.csv` | Smallest required substitute A* | Section 7.2 |
 | `scenarios_2027.csv` | Outcome probabilities of the 2027 scenarios | Section 8, Figure 9 |
+| `range_sensitivity.csv` | Credibility shares when one baseline range is changed (20,000 draws) | Section 5.4 |
+| `range_required_p.csv` | P index that brings the margin to zero under other ranges | Section 6.3 |
+| `axis_sensitivity.csv` | 2027: comparable steps for each parameter | Section 8.4 |
 
 In every output file the `version` column says which reading of B was used: `gozlenen_B` (observed B) or `potansiyel_B` (potential B).
 
