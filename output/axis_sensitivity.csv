@@ -1,18 +1,18 @@
 test,param,level,inandirici,rizali_devir
-baseline,,2025,0.4236,0.4418
-step,K,-0.2,0.3146,0.336
-step,K,+0.2,0.5386,0.5544
-step,P,-0.2,0.5802,0.5946
-step,P,+0.2,0.2084,0.2334
-step,p,-0.2,0.331,0.3516
-step,p,+0.2,0.512,0.5282
-history,K,2017,0.1732,0.198
-history,K,2022,0.7244,0.7352
-history,B,2022,0.33,0.3512
-history,B,2017,0.5732,0.5882
-history,P,2020,0.5058,0.5226
-history,P,2021,0.2766,0.2992
-history,p,2019,0.1204,0.1484
-history,p,2025,0.4236,0.4418
-congress,p,2019 level,0.2724,0.2948
-congress,p,least restrictive,0.6576,0.6692
+baseline,,2025,0.371,0.3906
+step,K,-0.2,0.2766,0.299
+step,K,+0.2,0.4812,0.4986
+step,P,-0.2,0.5204,0.536
+step,P,+0.2,0.1826,0.208
+step,p,-0.2,0.2556,0.279
+step,p,+0.2,0.4852,0.5024
+history,K,2017,0.1546,0.1802
+history,K,2022,0.6688,0.6812
+history,B,2022,0.29,0.3122
+history,B,2017,0.51,0.5264
+history,P,2020,0.4516,0.4698
+history,P,2021,0.2436,0.2664
+history,p,2019,0.0414,0.0718
+history,p,2025,0.371,0.3906
+congress,p,2019 level,0.1926,0.2172
+congress,p,least restrictive,0.6794,0.6906
