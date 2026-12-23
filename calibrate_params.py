@@ -31,8 +31,9 @@ import pandas as pd
 OUT = Path("data/processed/model")
 PARAMS = ["K", "B", "P", "kappa", "p", "W"]
 LOG_TRANSFORM = {"tur_inflation"}
-# Taban ölçek aralıkları (lo, hi). Orta noktalar örnek kalibrasyona (K=2, B=10, P=6, p=0.6) denk gelir.
-BASE_RANGE = {"K": (0.0, 4.0), "B": (6.0, 14.0), "P": (3.0, 9.0), "p": (0.45, 0.75),
+# Taban ölçek aralıkları (lo, hi). K, B, P, kappa ve W'nin orta noktaları örnek kalibrasyona denk gelir.
+# p: yazarın yargısı, 2019 için ~0.40 ve 2025 için ~0.60 (önceki sürüm: 0.45-0.75; bkz. robustness.py).
+BASE_RANGE = {"K": (0.0, 4.0), "B": (6.0, 14.0), "P": (3.0, 9.0), "p": (0.37, 0.77),
               "kappa": (0.0, 4.0), "W": (1.0, 5.0)}
 L_RANGE, M_RANGE = (2.0, 6.0), (0.0, 2.0)
 JITTER = 0.30   # ölçek sınırlarına ±%30 oynama
