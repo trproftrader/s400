@@ -16,16 +16,16 @@ Eksenler (skor kaydırmaları; skorlar [0, 1]'e kırpılır):
      alici_var : Rusya'nın şartlı rızası (E18) uygulanabilir
      alici_yok : dost üçüncü ülke bulunamaz; rıza yolu kapalı
 
-Dış seçenek: F-16 2026-27'de tam erişilebilir; A her çekilişte U(0, 1) (merkez 0,5).
-Marj: D_A = K - P - (1-p)L + pB - (1+p)A   (makaledeki gösterim)
+F-16 satışının etkisi modele dahil değildir (ölçülmedi; makalede sınırlama olarak belirtilir).
+Marj: D = K - P - (1-p)L + pB   (makaledeki gösterim)
 
 Sonuçlar (2027, her senaryo için çekiliş payları):
-  inandirici    : D_A > 0
+  inandirici    : D > 0
   rizali_devir  : alıcı var ve (inandırıcı ya da m > W)         Türkiye sorar, Rusya rıza verir
   tek_tarafli_cikarma : alıcı yok ve inandırıcı                  Türkiye sistemi Rusya'ya rağmen elden çıkarır
                         (ABD/NATO denetimine verir ya da devre dışı bırakır; alıcı gerekmez, ceza P)
   statuko       : geri kalan
-Kontrol senaryosu '2025_aynen': 2025 skorları, A = 0, alıcı var → calibration.csv'deki 2025 payını vermeli.
+Kontrol senaryosu '2025_aynen': 2025 skorları, alıcı var → calibration.csv'deki 2025 payını vermeli.
 """
 from __future__ import annotations
 
@@ -71,12 +71,12 @@ def scenario_row(base: pd.Series, meta: pd.DataFrame, sp: str, sk: str, sP: str)
 
 
 def simulate(rows: dict[str, pd.Series], meta: pd.DataFrame, n: int, seed: int = 23):
-    """rows: senaryo adı -> skor satırı. Aynı çekilişlerle her senaryo için (marj, p, W, m, A) döndürür."""
+    """rows: senaryo adı -> skor satırı. Aynı çekilişlerle her senaryo için (marj, p, W, m) döndürür."""
     rng = np.random.default_rng(seed)
     cols = list(next(iter(rows.values())).index)
     S = {k: v.reindex(cols).values.astype(float) for k, v in rows.items()}
     par_of = np.array([meta.loc[c, "param"] for c in cols])
-    out = {k: {f: np.empty(n) for f in ("margin", "p", "W", "m", "A")} for k in rows}
+    out = {k: {f: np.empty(n) for f in ("margin", "p", "W", "m")} for k in rows}
     for i in range(n):
         w = np.empty(len(cols))
         for par in cp.PARAMS:
@@ -93,7 +93,7 @@ def simulate(rows: dict[str, pd.Series], meta: pd.DataFrame, n: int, seed: int =
             elif lo == 0:            # K ve κ: maliyet, tanım gereği negatif olamaz
                 a = max(a, 0.0)
             scale[par] = (min(a, b), max(a, b))
-        L = rng.uniform(*cp.L_RANGE); m = rng.uniform(*cp.M_RANGE); A = rng.uniform(0, 1)
+        L = rng.uniform(*cp.L_RANGE); m = rng.uniform(*cp.M_RANGE)
         for k, s in S.items():
             val = {}
             for par, (a, b) in scale.items():
@@ -104,17 +104,16 @@ def simulate(rows: dict[str, pd.Series], meta: pd.DataFrame, n: int, seed: int =
                 val[par] = a + (b - a) * I
             kstar = val["P"] + (1 - val["p"]) * L - val["p"] * val["B"]
             o = out[k]
-            o["margin"][i], o["p"][i], o["W"][i], o["m"][i], o["A"][i] = val["K"] - kstar, val["p"], val["W"], m, A
+            o["margin"][i], o["p"][i], o["W"][i], o["m"][i] = val["K"] - kstar, val["p"], val["W"], m
     return out
 
 
-def outcomes(o: dict, use_A: bool, buyer: bool) -> dict:
-    mA = o["margin"] - ((1 + o["p"]) * o["A"] if use_A else 0)
-    cred = mA > 0
+def outcomes(o: dict, buyer: bool) -> dict:
+    cred = o["margin"] > 0
     consent = (cred | (o["m"] > o["W"])) if buyer else np.zeros_like(cred)
     unilat = np.zeros_like(cred) if buyer else cred
     return {"inandirici": cred.mean(), "rizali_devir": consent.mean(), "tek_tarafli_cikarma": unilat.mean(),
-            "statuko": 1 - consent.mean() - unilat.mean(), "marj_medyan": float(np.median(mA))}
+            "statuko": 1 - consent.mean() - unilat.mean(), "marj_medyan": float(np.median(o["margin"]))}
 
 
 def main():
@@ -131,20 +130,20 @@ def main():
         for sp, sk, sP in itertools.product(P_AXIS["p"], P_AXIS["K"], P_AXIS["P"]):
             rows[f"{sp}|{sk}|{sP}"] = scenario_row(base, meta, sp, sk, sP)
         sim = simulate(rows, meta, a.draws)
-        r = outcomes(sim["2025_aynen"], use_A=False, buyer=True)
+        r = outcomes(sim["2025_aynen"], buyer=True)
         res.append({"version": version, "scenario": "2025_aynen", "p": "", "K": "", "P": "", "kanal": "alici_var", **r})
         for key, o in sim.items():
             if key == "2025_aynen":
                 continue
             sp, sk, sP = key.split("|")
             for kanal in P_AXIS["kanal"]:
-                r = outcomes(o, use_A=True, buyer=(kanal == "alici_var"))
+                r = outcomes(o, buyer=(kanal == "alici_var"))
                 res.append({"version": version, "scenario": f"{key}|{kanal}", "p": sp, "K": sk, "P": sP,
                             "kanal": kanal, **r})
     df = pd.DataFrame(res)
     df.round(4).to_csv(OUT / "scenarios_2027.csv", index=False)
 
-    rep = ["2027 senaryoları (F-16 ikamesi A ~ U(0,1) dahil)", ""]
+    rep = ["2027 senaryoları (F-16 seçeneği modele dahil değil)", ""]
     cal = pd.read_csv(OUT / "calibration.csv")
     for v in df["version"].unique():
         c25 = cal[(cal["version"] == v) & (cal["year"] == BASE_YEAR)]["share_credible"].iloc[0]

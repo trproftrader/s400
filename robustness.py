@@ -1,4 +1,4 @@
-"""5. adım: aralık ve eksen duyarlılığı (makalede Bölüm 5.4, 6.3 ve 8.4).
+"""5. adım: aralık ve eksen duyarlılığı (makalede Bölüm 5.4, 6.3 ve 7.4).
 
 Depo kökünde, README'deki Route A dosyaları hazırken çalıştırın:  python robustness.py
 Girdi : data/processed/model/model_params.csv
@@ -9,7 +9,7 @@ Girdi : data/processed/model/model_params.csv
 1. range_sensitivity: çekiliş düzeni calibrate_params.monte_carlo ile aynı (ağırlıklar, sınırlarda ±%30, L);
    her satırda yalnızca bir parametrenin aralığı değişir. Tohum ve çekiliş sayısı (20.000) farklı olduğu
    için taban satırı calibration.csv'den 1-2 puan sapar.
-2. axis_sensitivity: scenarios_2027.simulate, 5.000 çekiliş, A ~ U(0,1), alıcı var. Taban = 2025 skorları.
+2. axis_sensitivity: scenarios_2027.simulate, 5.000 çekiliş, alıcı var. Taban = 2025 skorları.
    step       : parametrenin göstergeleri ±0,2 (K'de yalnızca ekonomik göstergeler), [0,1]'e kırpılır
    history    : parametrenin bütün göstergeleri, endeksinin 2017-2025'te en düşük / en yüksek olduğu yıldan
    congress   : yürütme sinyali 1 kalır; Kongre skorları 2019 düzeyi (0, 0) / en az kısıtlayıcı (1, 0,8)
@@ -94,7 +94,7 @@ def axis_table(sc, meta):
         rows[("congress", "p", lab)] = r
     sim = sc27.simulate(rows, meta, 5000)
     return pd.DataFrame([{"test": k[0], "param": k[1], "level": k[2],
-                          **{m: sc27.outcomes(o, True, True)[m] for m in ("inandirici", "rizali_devir")}}
+                          **{m: sc27.outcomes(o, True)[m] for m in ("inandirici", "rizali_devir")}}
                          for k, o in sim.items()])
 
 

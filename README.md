@@ -16,7 +16,6 @@ build_vector.py         step 1 (called by collect_model_data.py): dyadic indicat
 build_dyad_db.py        step 1 (called by collect_model_data.py): dyadic panel database
 calibrate_params.py     step 2: parameter indices, calibration, Monte Carlo
 validate_model.py       step 3: decomposition of the margin, required P, validation
-outside_option.py       step 4a: outside option (F-16 substitute)
 scenarios_2027.py       step 4b: 2027 scenarios
 robustness.py           step 5: other parameter ranges, comparable scenario steps
 requirements.txt        Python packages
@@ -43,7 +42,6 @@ cp input/model_params.csv data/processed/model/
 
 python calibrate_params.py    # proxy_scores, param_index, calibration
 python validate_model.py      # decomposition, required_shift, validation
-python outside_option.py      # outside_option, outside_option_required
 python scenarios_2027.py      # scenarios_2027
 python robustness.py          # range_sensitivity, range_required_p, axis_sensitivity
 ```
@@ -80,7 +78,7 @@ This route rebuilds `model_params.csv` itself and then runs Route A. It needs an
 
    Do not write keys into `config.py`; the code reads them from the environment.
 
-4. Run step 1, then the five commands of Route A (without the `cp` lines):
+4. Run step 1, then the four commands of Route A (without the `cp` lines):
 
    ```
    python collect_model_data.py
@@ -114,12 +112,10 @@ Columns of `model_params.csv`: `year`, `param` (K, B, P, p, kappa, W), `proxy` (
 | `decomposition.csv` | Parameter contributions to the change in the margin | Section 6.2, Figure 6 |
 | `required_shift.csv` | Level of P that brings the margin to zero | Section 6.3, Figure 7 |
 | `validation.csv` | Annual credibility share and the chronology | Section 6.1 |
-| `outside_option.csv` | Credibility by substitute level | Section 7, Figure 8 |
-| `outside_option_required.csv` | Smallest required substitute A* | Section 7.2 |
-| `scenarios_2027.csv` | Outcome probabilities of the 2027 scenarios | Section 8, Figure 9 |
+| `scenarios_2027.csv` | Outcome probabilities of the 2027 scenarios | Section 7, Figure 8 |
 | `range_sensitivity.csv` | Credibility shares when one baseline range is changed (20,000 draws) | Section 5.4 |
 | `range_required_p.csv` | P index that brings the margin to zero under other ranges | Section 6.3 |
-| `axis_sensitivity.csv` | 2027: comparable steps for each parameter | Section 8.4 |
+| `axis_sensitivity.csv` | 2027: comparable steps for each parameter | Section 7.4 |
 
 In every output file the `version` column says which reading of B was used: `gozlenen_B` (observed B) or `potansiyel_B` (potential B).
 
@@ -139,12 +135,11 @@ Some column and value names are Turkish; their English meaning is given below.
 | `share_ask_consent` | | Share of draws in which Türkiye asks for consent |
 | `margin_p10`, `margin_median`, `margin_p90` | | Distribution of the margin across draws |
 | `P_required`, `P_index_required` | P_req | P that brings the margin to zero, and its 0–1 index |
-| `A_level`, `A_required_*` | A, A* | F-16 substitute and the smallest value that pushes the threat out of credibility |
 | `rizali_devir` | | Consented transfer |
 | `tek_tarafli_cikarma` | | Unilateral divestment |
 | `statuko` | | Status quo |
 | `kanal` | | Transfer channel: `alici_var` (buyer available) / `alici_yok` (no buyer) |
-| `marj_medyan` | D_A | Median of the margin with the outside option in the scenario |
+| `marj_medyan` | D | Median of the margin in the scenario |
 
 Scenario axis values in `scenarios_2027.csv`: `p` is `yuksek` / `orta` / `dusuk` (high / medium / low); `K` is `dusus` / `sok` (recovery / shock); `P` is `savas` / `ateskes` (war continues / ceasefire).
 
