@@ -1,4 +1,4 @@
-# Credible Threats and the Price of Consent: Türkiye's S-400/F-35 Dilemma — code and data
+# The Price of Consent: Türkiye's S-400 Dilemma, 2017–2025 — code and data
 
 This repository holds the Python code, the input files from which every number in the paper was produced, and the output files that contain all of its results. Checking a result does not require running code: comparing the relevant row of an output file with the figure or table in the paper is enough. The steps of the calculation are in Section 5 of the paper. To reproduce the results, see [Running the code](#running-the-code).
 
@@ -16,7 +16,7 @@ build_vector.py         step 1 (called by collect_model_data.py): dyadic indicat
 build_dyad_db.py        step 1 (called by collect_model_data.py): dyadic panel database
 calibrate_params.py     step 2: parameter indices, calibration, Monte Carlo
 validate_model.py       step 3: decomposition of the margin, required P, validation
-scenarios_2027.py       step 4b: 2027 scenarios
+scenarios_2027.py       step 4:  scenarios from 2025 conditions
 robustness.py           step 5: other parameter ranges, comparable scenario steps
 requirements.txt        Python packages
 ```
@@ -98,7 +98,7 @@ Sources revise their published data from time to time, so Route B can give sligh
 | `tourism_arrivals_manual.csv` | Arriving visitors by nationality | Ministry of Culture and Tourism |
 | `congress_bills.csv` | 100 Türkiye bills | congress.gov |
 | `class_overrides.csv` | Hand coding of the bills, with reasons | Author |
-| `key_events.csv` | 37 events and their sources | `source_url` column |
+| `key_events.csv` | 37 events and their sources; the paper uses the 26 events up to 2025 | `source_url` column |
 
 Columns of `model_params.csv`: `year`, `param` (K, B, P, p, kappa, W), `proxy` (indicator name), `value`, `unit`, `direction` (+ or −: whether the indicator raises or lowers the parameter), `source`, `status`.
 
@@ -112,10 +112,10 @@ Columns of `model_params.csv`: `year`, `param` (K, B, P, p, kappa, W), `proxy` (
 | `decomposition.csv` | Parameter contributions to the change in the margin | Section 6.2, Figure 6 |
 | `required_shift.csv` | Level of P that brings the margin to zero | Section 6.3, Figure 7 |
 | `validation.csv` | Annual credibility share and the chronology | Section 6.1 |
-| `scenarios_2027.csv` | Outcome probabilities of the 2027 scenarios | Section 7, Figure 8 |
+| `scenarios_2027.csv` | Outcome shares of the scenarios | Section 7, Figure 8 |
 | `range_sensitivity.csv` | Credibility shares when one baseline range is changed (20,000 draws) | Section 5.4 |
 | `range_required_p.csv` | P index that brings the margin to zero under other ranges | Section 6.3 |
-| `axis_sensitivity.csv` | 2027: comparable steps for each parameter | Section 7.4 |
+| `axis_sensitivity.csv` | Comparable steps from 2025 conditions for each parameter | Section 7.4 |
 
 In every output file the `version` column says which reading of B was used: `gozlenen_B` (observed B) or `potansiyel_B` (potential B).
 
@@ -131,7 +131,7 @@ Some column and value names are Turkish; their English meaning is given below.
 | `margin`, `margin_base` | D | Margin, K − K* |
 | `d_margin` | ΔD | Change in the margin from the previous year |
 | `c_K`, `c_P`, `c_p`, `c_B` | | Contributions to ΔD: ΔK, −ΔP, (L + B̄)Δp, p̄ΔB |
-| `share_credible`, `inandirici` | | Share of draws with D > 0 (threat credible) |
+| `share_credible`, `inandirici` | | Share of draws with D > 0 (exit option credible) |
 | `share_ask_consent` | | Share of draws in which Türkiye asks for consent |
 | `margin_p10`, `margin_median`, `margin_p90` | | Distribution of the margin across draws |
 | `P_required`, `P_index_required` | P_req | P that brings the margin to zero, and its 0–1 index |
